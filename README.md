@@ -5,7 +5,7 @@
 <img src="https://img.shields.io/github/issues/IronOxidizer/gui-toolkit-benchmarks">
 </p>
 <p align="center">A suite of benchmarks for measuring the performance of various system GUI toolkits</p>
-<p  align="center"><a href="https://ironoxidizer.github.io/gui-toolkit-benchmarks">ironoxidizer.github.io/gui-toolkit-benchmarks</a></p>
+<p  align="center"><a href="https://andrevallestero.github.io/gui-toolkit-benchmarks">andrevallestero.github.io/gui-toolkit-benchmarks</a></p>
 
 This project was created with the hopes of creating competition between various GUI toolkit projects in the same way that the [TechEmpower](https://github.com/TechEmpower/FrameworkBenchmarks) and [krausest](https://github.com/krausest/js-framework-benchmark) benchmarks [raised the bar](https://en.wikipedia.org/wiki/Wirth%27s_law).
 
